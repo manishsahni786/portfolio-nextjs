@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You for Reaching Out</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background-color: #0a0a0a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 24px; }
+    .container { max-width: 600px; margin: 0 auto; }
+    .header { text-align: center; padding: 32px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .logo { font-size: 24px; font-weight: 700; color: #ffffff; }
+    .logo span { color: #f97316; }
+    .check { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin: 0 auto 16px; background: rgba(249,115,22,0.15); border: 2px solid rgba(249,115,22,0.3); border-radius: 50%; font-size: 24px; color: #f97316; }
+    .content { background: #111111; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; margin-top: 24px; padding: 32px; text-align: center; }
+    .content h1 { font-size: 20px; color: #ffffff; margin-bottom: 12px; }
+    .content p { font-size: 14px; color: #a3a3a3; line-height: 1.7; }
+    .content .highlight { color: #f97316; font-weight: 600; }
+    .details { background: rgba(249,115,22,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 16px; margin-top: 20px; }
+    .details p { font-size: 13px; color: #a3a3a3; }
+    .details .label { color: #f97316; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+    .divider { height: 1px; background: rgba(255,255,255,0.08); margin: 20px 0; }
+    .footer { text-align: center; padding: 24px; margin-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); }
+    .footer p { font-size: 12px; color: #525252; }
+    .footer a { color: #f97316; text-decoration: none; }
+    .social { display: inline-block; margin: 8px 4px; padding: 6px 12px; background: rgba(249,115,22,0.1); border: 1px solid rgba(249,115,22,0.2); border-radius: 6px; font-size: 12px; color: #f97316; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">&lt;<span>Manish</span> /&gt;</div>
+    </div>
+
+    <div class="content">
+      <div class="check">✓</div>
+      <h1>Thank You, <span class="highlight"><%= name %></span>!</h1>
+      <p>I&apos;ve received your message and appreciate you taking the time to reach out. I typically respond within 24 hours.</p>
+
+      <div class="details">
+        <p class="label">Subject</p>
+        <p><%= subject %></p>
+      </div>
+
+      <div class="divider"></div>
+
+      <p>In the meantime, feel free to explore my GitHub or connect with me on LinkedIn.</p>
+    </div>
+
+    <div style="text-align: center; margin-top: 16px;">
+      <a class="social" href="https://github.com/manishsahni786">GitHub</a>
+      <a class="social" href="https://linkedin.com/in/manish-sahni-359070293">LinkedIn</a>
+      <a class="social" href="mailto:manishsahni982@gmail.com">Email Me</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 Manish Sahni. All rights reserved.</p>
+      <p>This is an automated confirmation from your portfolio contact form.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+import { Project } from '@/types'
+
+export const projects: Project[] = [
+  {
+    name: 'Campaign Tool & Event Booth Backend',
+    description: 'Centralized backend system for managing diverse campaigns and real-time event booth lead capturing with marketing automation integration.',
+    tech: ['Node.js', 'TypeScript', 'MongoDB', 'REST APIs', 'Eloquent', 'OAuth 2.0'],
+    features: [
+      'Role-based access control (RBAC) for Admins, Managers, and Organizations',
+      'Dynamic campaign dashboard with CRUD operations',
+      'Oracle Eloqua integration for marketing automation',
+      'Custom Data Objects (CDOs) for campaign and lead storage',
+    ],
+    github: 'https://github.com/manishsahni786',
+    category: 'backend',
+    featured: true,
+  },
+  {
+    name: 'PlanIt V3',
+    description: 'Collaborative project management tool supporting Kanban and Scrum methodologies for efficient workflow tracking.',
+    tech: ['Node.js', 'TypeScript', 'Redis', 'MongoDB', 'REST APIs', 'Google OAuth 2.0'],
+    features: [
+      'Kanban and Scrum board support',
+      'Secure Google OAuth 2.0 authentication',
+      'Role-based permissions for project boards',
+      'MongoDB aggregation pipelines for performance',
+    ],
+    github: 'https://github.com/manishsahni786',
+    category: 'backend',
+    featured: true,
+  },
+  {
+    name: 'PlanIt Super Admin Backend',
+    description: 'Scalable multi-tenant SaaS backend using Domain-Driven Design (DDD) with real-time notifications and billing engine.',
+    tech: ['Node.js', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL', 'Redis', 'Docker'],
+    features: [
+      'Multi-tenant SaaS architecture with Domain-Driven Design',
+      'Real-time notifications via Server-Sent Events (SSE) – 80% less polling',
+      'Dynamic billing engine with MRR/ARR reporting',
+      'Redis-backed caching with 30-40% API response improvement',
+      'JWT authentication, RBAC, and centralized audit logging',
+    ],
+    github: 'https://github.com/manishsahni786',
+    category: 'backend',
+    featured: true,
+  },
+  {
+    name: 'CCAI Chatbot Backend',
+    description: 'Backend architecture for a conversational AI chatbot with real-time interaction handling.',
+    tech: ['Node.js', 'Firebase', 'TypeScript'],
+    features: [
+      'Real-time interaction handling via Firebase',
+      'Seamless data synchronization across sessions',
+      'Scalable backend architecture',
+    ],
+    github: 'https://github.com/manishsahni786',
+    category: 'ai',
+    featured: false,
+  },
+  {
+    name: 'Blast Golf POC',
+    description: 'Unity 3D-based golf game proof of concept with C# scripting and cross-functional integration.',
+    tech: ['Unity 3D', 'C#'],
+    features: [
+      'Unity 3D game environment',
+      'C# scripting for game mechanics',
+      'Cross-functional integration',
+    ],
+    github: 'https://github.com/manishsahni786',
+    category: 'fullstack',
+    featured: false,
+  },
+  {
+    name: 'ONDC SRV Specifications',
+    description: 'UI components and API documentation for ONDC network specification standards.',
+    tech: ['Node.js', 'Swagger UI', 'JavaScript'],
+    features: [
+      'UI components for specification browsing',
+      'Swagger UI integration for API documentation',
+      'Standardized API documentation',
+    ],
+    github: 'https://github.com/manishsahni786',
+    category: 'fullstack',
+    featured: false,
+  },
+]
