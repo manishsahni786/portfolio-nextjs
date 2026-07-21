@@ -20,15 +20,15 @@ const highlight = (text: string, terms: string[]) => {
 
 const aboutParagraphs = [
   {
-    text: 'Highly motivated Software Engineer with experience in backend development using Node.js, TypeScript, and Go. Skilled in designing scalable APIs, integrating marketing automation tools, and managing databases including MongoDB and PostgreSQL.',
-    highlights: ['Node.js', 'TypeScript', 'Go'],
+    text: 'Full Stack Developer with experience designing and developing scalable web applications using the MERN Stack (MongoDB, Express.js, React.js, Node.js) and TypeScript. Skilled in building responsive UIs, developing secure REST APIs, and managing databases including MongoDB and PostgreSQL.',
+    highlights: ['MERN Stack', 'MongoDB', 'Express.js', 'React.js', 'Node.js', 'TypeScript'],
   },
   {
-    text: 'Experienced in building robust systems with Microservices architecture, Docker, and Redis, alongside a unique background in Unity 3D game development.',
-    highlights: ['Microservices'],
+    text: 'Experienced in building full-stack desktop applications with Electron and React.js, integrating payment gateways (Stripe, Razorpay), and implementing enterprise-grade authentication systems including OAuth 2.0, Microsoft SSO, and Azure AD.',
+    highlights: ['Electron', 'React.js', 'Stripe', 'Razorpay'],
   },
   {
-    text: 'Passionate about technical problem-solving and creating high-performance full-stack applications with a focus on scalable backend architecture, AI/LLM integration, and developer experience.',
+    text: 'Passionate about technical problem-solving and creating high-performance full-stack applications with a focus on scalable architecture, modern frontend practices, and developer experience.',
     highlights: [],
   },
 ]

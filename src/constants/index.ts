@@ -11,7 +11,7 @@ export {
   FOOTER,
   LOGO,
 } from './content'
-export { CONTACT, CONTACT_FORM, CONTACT_VALIDATION } from './contact'
+export { CONTACT, CONTACT_FORM, CONTACT_EMAIL, CONTACT_VALIDATION } from './contact'
 export {
   SKILL_CATEGORY_COLORS,
   SKILL_BAR_COLORS,

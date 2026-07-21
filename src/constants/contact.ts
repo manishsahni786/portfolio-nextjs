@@ -51,9 +51,24 @@ export const CONTACT_FORM = {
   },
 } as const
 
+export const CONTACT_EMAIL = {
+  service: 'gmail',
+  templateDir: 'email-templates',
+  templateExtension: '.ejs',
+  templates: {
+    notification: 'notification',
+    confirmation: 'confirmation',
+  },
+  subjectPrefix: '[Portfolio] ',
+  confirmationSubject: (name: string) => `Thank you for reaching out, ${name}!`,
+  newlineReplacement: '<br>',
+} as const
+
 export const CONTACT_VALIDATION = {
   required: (field: string) => `${field} is required`,
+  allFieldsRequired: 'All fields are required',
   invalidEmail: 'Invalid email',
+  failedToSend: 'Failed to send message',
   emailRegex: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
   fieldLabels: {
     name: 'Name',
